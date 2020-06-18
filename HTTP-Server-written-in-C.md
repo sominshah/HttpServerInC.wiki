@@ -7,7 +7,7 @@ C is a general-purpose programming language and can efficiently work on enterpri
 The faster execution speed of C makes it useful for the applications that largely depends on the time.
 In today's world of e-commerce and AI, time to market is everything. CMS' like Wordpress and others offer almost ready to deploy web pages.
 C development is not particularly easy when compared to technologies like PHP, Java, C#. Web developers tend to select simpler languages with features like garbage collection and less source code, that prioritize quick results over performance.
-very few good C++ libraries are available for web servers.
+very few good C libraries are available for web servers.
 # How does it work?
 It is based on the HTTP 1.1 protocol to provide HTTP services to the client.
 * For every new client it creates a new TCP connection and after the handshake, it is ready to serve.
