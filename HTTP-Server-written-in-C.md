@@ -8,6 +8,8 @@ The faster execution speed of C makes it useful for the applications that largel
 In today's world of e-commerce and AI, time to market is everything. CMS' like Wordpress and others offer almost ready to deploy web pages.
 C development is not particularly easy when compared to technologies like PHP, Java, C#. Web developers tend to select simpler languages with features like garbage collection and less source code, that prioritize quick results over performance.
 very few good C libraries are available for web servers.
+# Technologies used in this project
+### Language: C [created Custom parser,Custom Data Structure library, WinSock for socket programming, and win32 for multi-threading both are available in MinGW]
 # How does it work?
 It is based on the HTTP 1.1 protocol to provide HTTP services to the client.
 * For every new client it creates a new TCP connection and after the handshake, it is ready to serve.
